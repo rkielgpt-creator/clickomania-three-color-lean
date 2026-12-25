@@ -1,0 +1,128 @@
+name = "ClickomaniaReview"
+version = "1.0.0"
+defaultTargets = ["ClickomaniaSolution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "69552756cd8a2d2d48763cf7279fd814d6a1224d"
+
+[[lean_lib]]
+name = "SameGame"
+
+[[lean_lib]]
+name = "Clickomania"
+
+[[lean_lib]]
+name = "Chain"
+
+[[lean_lib]]
+name = "ClickomaniaChallenge"
+
+[[lean_lib]]
+name = "ClickomaniaSolution"
+
+[[lean_lib]]
+name = "ClickomaniaPumping"
+
+[[lean_lib]]
+name = "ClickomaniaParseTree"
+
+[[lean_lib]]
+name = "ClickomaniaNormalConversion"
+
+[[lean_lib]]
+name = "ClickomaniaDoubleGreibach"
+
+[[lean_lib]]
+name = "ClickomaniaBinaryNormalization"
+
+[[lean_lib]]
+name = "ClickomaniaQuantitative"
+
+[[lean_lib]]
+name = "ClickomaniaBinaryRuns"
+
+[[lean_lib]]
+name = "ClickomaniaPDA"
+
+[[lean_lib]]
+name = "ClickomaniaDeterministicPDA"
+
+[[lean_lib]]
+name = "ClickomaniaFinalPDA"
+
+[[lean_lib]]
+name = "ClickomaniaTransducer"
+
+[[lean_lib]]
+name = "ClickomaniaBinaryGenerator"
+
+[[lean_lib]]
+name = "ClickomaniaNonDeterministic"
+
+[[lean_lib]]
+name = "ClickomaniaBinaryNames"
+
+[[lean_lib]]
+name = "ClickomaniaStreaming"
+
+[[lean_lib]]
+name = "ClickomaniaBinaryNamesResource"
+
+[[lean_lib]]
+name = "ClickomaniaExponent"
+
+[[lean_lib]]
+name = "ClickomaniaSharpChain"
+
+[[lean_lib]]
+name = "ClickomaniaTwoMarkers"
+
+[[lean_lib]]
+name = "ClickomaniaEndmarker"
+
+[[lean_lib]]
+name = "ClickomaniaEndmarkerNonDeterministic"
+
+[[lean_lib]]
+name = "ClickomaniaInterval"
+
+[[lean_lib]]
+name = "ClickomaniaTableDP"
+
+[[lean_lib]]
+name = "ClickomaniaLR"
+
+[[lean_lib]]
+name = "ClickomaniaWordRAM"
+
+[[lean_lib]]
+name = "ClickomaniaMachineBounds"
+
+[[lean_lib]]
+name = "ClickomaniaActualEmitter"
+
+[[lean_lib]]
+name = "ClickomaniaCompiler"
+
+[[lean_lib]]
+name = "ClickomaniaCompilerCost"
+
+[[lean_lib]]
+name = "ClickomaniaRawBinary"
+
+[[lean_lib]]
+name = "ClickomaniaRAM"
+
+[[lean_lib]]
+name = "ClickomaniaComplexityModel"
+
+[[lean_lib]]
+name = "ClickomaniaTheorem2Complete"
+
+[[lean_lib]]
+name = "ClickomaniaBinaryColorCriterion"
+
+[[lean_lib]]
+name = "ClickomaniaBinaryColorDecider"

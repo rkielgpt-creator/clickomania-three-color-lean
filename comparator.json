@@ -1,0 +1,41 @@
+{
+  "challenge_module": "ClickomaniaChallenge",
+  "solution_module": "ClickomaniaSolution",
+  "theorem_names": [
+    "ClickomaniaPalomar.three_colour_const",
+    "ClickomaniaPalomar.chain_bound",
+    "ClickomaniaPalomar.many_colour",
+    "ClickomaniaPalomar.length_ternary",
+    "ClickomaniaPalomar.ternary_any",
+    "ClickomaniaPalomar.double_greibach_nonempty",
+    "ClickomaniaPalomar.complete_grammar_reduction",
+    "ClickomaniaPalomar.cfg_pumping",
+    "ClickomaniaPalomar.D_not_contextFree",
+    "ClickomaniaPalomar.finite_winner_grammar",
+    "ClickomaniaPalomar.fin_winners_not_dpda",
+    "ClickomaniaPalomar.binary_name_target",
+    "ClickomaniaPalomar.streaming_plan_reduction",
+    "ClickomaniaPalomar.streaming_registers",
+    "Clickomania.switch_win",
+    "Clickomania.many_colourP",
+    "SameGame.Chain.chain_bound_sharp",
+    "ClickomaniaInterval.slice_recurrence",
+    "ClickomaniaInterval.decideWinner_correct",
+    "ClickomaniaInterval.direct_resource_bound",
+    "ClickomaniaPDA.fin_winners_not_endmarker_dpda",
+    "ClickomaniaPDA.LR.no_lr_table",
+    "ClickomaniaWordRAM.LogRealizer.space_bits",
+    "ClickomaniaWordRAM.binary_expansion_length_valid",
+    "ClickomaniaWordRAM.theorem1_actual",
+    "ClickomaniaWordRAM.theorem2",
+    "ClickomaniaBinaryRuns.odd_criterion",
+    "ClickomaniaBinaryRuns.even_criterion",
+    "ClickomaniaBinaryRuns.binaryColor_live_word_bits",
+    "ClickomaniaBinaryRuns.binary_color_logspace"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,197 @@
+version: v0.4
+project:
+  name: "One-row Clickomania with three colors is as hard as context-free recognition"
+  description: >-
+    Formalization of Ryan Kielhorn's 19 December 2026 paper (Zenodo DOI
+    10.5281/zenodo.25407247). A move removes a maximal constant run of
+    length at least two. A word wins when some legal sequence empties it,
+    including the empty word. For every context-free grammar on Fin k,
+    an actual deterministic word-RAM streaming reduction f to three colors
+    satisfies x in the language iff f(x) wins, including empty input.
+    Constants C,D bound the output length by C(n+1)(clog_2(n+2)+1) for
+    input length n and the charged time by D(output length+1).
+    The explicit LogRealizer gives logarithmic working bits. For every
+    fixed s>=3 the winner language is LOGCFL-complete under the defined
+    deterministic log-space many-one reductions and has recognition-time
+    exponent equal to the corresponding infimum gamma for all fixed
+    finite-alphabet context-free grammars in the same word-RAM model.
+    The same holds for lists of nonempty binary color names delimited by
+    a third token, with time measured in raw bit-and-delimiter length;
+    malformed input is rejected. The admissible exponent sets are nonempty
+    and 1<=gamma<=3. The exact interval recurrence and executable table
+    have cubic charged operation and quadratic Boolean cell bounds.
+    The original and alternating-two-marker grammar constructions, both chain
+    bounds 4L+6 and 4L+4, finite-alphabet normalization for nonempty words,
+    original substitution and length, pumping lemma, fixed binary-name
+    expansion grammar and exact doubled length, and fixed-table emission
+    and register bounds are compared. For every s>=2 no deterministic finite
+    pushdown recognizer, including one with a right endmarker, or finite
+    operational bounded-lookahead shift/reduce table recognizes the winners.
+    The cited Biedl odd/even binary-color criterion and an actual literal
+    binary-color logarithmic-bit-space decision procedure are proved, with
+    polynomial charged time, not the cited optimized linear time. Conventional
+    Turing logspace equivalence and Knuth's LR grammar-to-table construction
+    are mathematical context, not additional Lean axioms.
+  authors: ["Ryan Kielhorn"]
+  responsible_maintainers: ["Ryan Kielhorn"]
+  license: CC-BY-4.0
+classification:
+  arxiv: [cs.FL, cs.CC]
+  msc2020: ["68Q45", "68Q25", "91A46"]
+sources:
+  - title: "One-row Clickomania with three colors is as hard as context-free recognition"
+    authors: ["Ryan Kielhorn"]
+    type: paper
+    relationship: formalizes
+    id: "https://doi.org/10.5281/zenodo.25407247"
+    note: "Version one; Theorem 1 recognition and length, Propositions 7 and 8, Lemma 9, the binary-name expansion, and the no-deterministic-pushdown assertion in Proposition 10."
+  - title: "The complexity of Clickomania"
+    authors: ["T. C. Biedl", "E. D. Demaine", "M. L. Demaine", "R. Fleischer", "L. Jacobsen", "J. I. Munro"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1017/9781316135167.029"
+  - title: "An elementary proof of double Greibach normal form"
+    authors: ["J. Engelfriet"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1016/0020-0190(92)90101-Z"
+    note: "Classical normal-form theorem cited in the manuscript; this entry independently proves its finite-alphabet nonempty-word form."
+  - title: "The hardest context-free language"
+    authors: ["S. A. Greibach"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1137/0202025"
+  - title: "Winning words in one-dimensional Same Game"
+    authors: ["J. D. Holden III"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.5281/zenodo.24447523"
+  - title: "Non-D-finiteness of the winning-word series for one-dimensional Same Game"
+    authors: ["Ryan Kielhorn"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.5281/zenodo.25265688"
+    note: "Source of companion game and ternary encoding modules."
+  - title: "On the translation of languages from left to right"
+    authors: ["D. E. Knuth"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1016/S0019-9958(65)90426-2"
+    note: "Classical LR grammar-to-parser equivalence; the finite operational table compiler is independently formalized."
+related_formalizations:
+  - title: "Original Clickomania version-one Lean supplement"
+    authors: ["Ryan Kielhorn"]
+    id: "https://doi.org/10.5281/zenodo.25407247"
+    relationship: adapts
+  - title: "Original Same Game version-one Lean supplement"
+    authors: ["Ryan Kielhorn"]
+    id: "https://doi.org/10.5281/zenodo.25265688"
+    relationship: uses
+    note: "The published companion source files are shared verbatim before the module-system migration."
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  scope: "Thirty exact targets: principal Theorems 1 and 2, direct interval algorithm, sharper chain and two-marker variant, finite parser impossibility, cited binary-color criterion and logarithmic-space decision, plus supporting grammar and encoding arguments."
+  main_results:
+    - declaration: "ClickomaniaPalomar.three_colour_const"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.chain_bound"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.many_colour"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.length_ternary"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.ternary_any"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.double_greibach_nonempty"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.complete_grammar_reduction"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.cfg_pumping"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.D_not_contextFree"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.finite_winner_grammar"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.fin_winners_not_dpda"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.binary_name_target"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.streaming_plan_reduction"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPalomar.streaming_registers"
+      file: "ClickomaniaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "Clickomania.switch_win"
+      file: "Clickomania/Switch.lean"
+      comparator_config: "comparator.json"
+    - declaration: "Clickomania.many_colourP"
+      file: "ClickomaniaTwoMarkers.lean"
+      comparator_config: "comparator.json"
+    - declaration: "SameGame.Chain.chain_bound_sharp"
+      file: "ClickomaniaSharpChain.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaInterval.slice_recurrence"
+      file: "ClickomaniaInterval.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaInterval.decideWinner_correct"
+      file: "ClickomaniaTableDP.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaInterval.direct_resource_bound"
+      file: "ClickomaniaTableDP.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPDA.fin_winners_not_endmarker_dpda"
+      file: "ClickomaniaEndmarkerNonDeterministic.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPDA.LR.no_lr_table"
+      file: "ClickomaniaLR.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaWordRAM.LogRealizer.space_bits"
+      file: "ClickomaniaComplexityModel.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaWordRAM.binary_expansion_length_valid"
+      file: "ClickomaniaTheorem2Complete.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaWordRAM.theorem1_actual"
+      file: "ClickomaniaTheorem2Complete.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaWordRAM.theorem2"
+      file: "ClickomaniaTheorem2Complete.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaBinaryRuns.odd_criterion"
+      file: "ClickomaniaBinaryColorCriterion.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaBinaryRuns.even_criterion"
+      file: "ClickomaniaBinaryColorCriterion.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaBinaryRuns.binaryColor_live_word_bits"
+      file: "ClickomaniaBinaryColorDecider.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ClickomaniaBinaryRuns.binary_color_logspace"
+      file: "ClickomaniaBinaryColorDecider.lean"
+      comparator_config: "comparator.json"
+fidelity:
+  divergences: "The original first-occurrence and fixed-table bank-and-stride label assignments need not yield identical literal boards, but both preserve winning. The explicit finite deterministic word-RAM model verifies charged streaming, replay and buffered composition and logarithmic word cost; standard Turing logspace simulation is explained in the resource document. The operational finite LR table compiler is formalized, while the classical grammar-to-table theorem is cited. The binary-color decider formalizes cited odd/even criteria and uses a polynomial-time pointer scan, not the earlier optimized linear time. The cubic gamma upper bound uses the direct interval table rather than the sharper prior matrix multiplication bound."
+automation:
+  methods:
+    - method: agent
+      tool_setup: "The original manuscript credits Claude Fable 5.2 with the construction, proofs and original Lean formalization under Ryan Kielhorn's direction, with ChatGPT assisting revision and additional checks."
+    - method: agent
+      tool_setup: "ChatGPT Dot migrated the exact published source to the Lean module system, added complete proofs of arbitrary CFG normalization, quantitative length, the pumping lemma, deterministic-pushdown nonrecognition, the binary-name target grammar, full word-RAM complexity and time exponent, sharp chain and alternating marker, interval algorithm, finite LR parser and binary-color odd/even criterion plus pointer decider, and prepared standalone Challenge and Solution files."
+review:
+  status: agent-reviewed
+  notes: "The modern Lean build passed all thirty exact targets with standard foundational axioms. Independent standalone Challenge comparison passed the statement and axiom checks. All three stock kernels separately accepted the exact Solution export; the local combined invocation could not launch its isolated kernel subprocesses. Palomar independently verifies its pinned submission. No human referee endorsement is claimed."
