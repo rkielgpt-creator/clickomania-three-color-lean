@@ -1,4 +1,10 @@
-# Local verification
+# Revision verification
+
+The conventional LR(k) implication and exclusion are kernel-checked in the four additional modules. The revised independent Challenge compiled against canonical Mathlib only, and the revised Solution compiled with all exact dependencies. All 31 exact target names match the configured comparison list, with only `propext`, `Classical.choice` and `Quot.sound` in every axiom report. See `audit-revision/`.
+
+The full revised 31-target independent export comparison and external kernel verification remain pending. The complete pinned Palomar reusable workflow must run on the final commit before submission. The historical 30-target receipts below remain valid for previously approved commit `cf7c65304a5a1f5ddd4e5eb5fe44f953abc24c91`. No revised registry acceptance or independent-kernel pass is asserted.
+
+## Historical 30-target local verification
 
 Pinned Lean 4.36.0-rc2; Mathlib revision 69552756cd8a2d2d48763cf7279fd814d6a1224d.
 

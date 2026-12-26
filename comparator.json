@@ -31,7 +31,8 @@
     "ClickomaniaBinaryRuns.odd_criterion",
     "ClickomaniaBinaryRuns.even_criterion",
     "ClickomaniaBinaryRuns.binaryColor_live_word_bits",
-    "ClickomaniaBinaryRuns.binary_color_logspace"
+    "ClickomaniaBinaryRuns.binary_color_logspace",
+    "ClickomaniaPDA.GrammarLR.no_lr_grammar"
   ],
   "permitted_axioms": [
     "propext",

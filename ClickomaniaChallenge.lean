@@ -8,11 +8,11 @@ public import Mathlib.Tactic
 /-!
 # Independent Palomar statement specification
 
-This Challenge states the thirty compared results independently. Its deliberate
+This Challenge states the thirty-one compared results independently. Its deliberate
 `sorry` holes are statement-only, in accord with the registry's standard
 format (https://palomar-registry.org/how-to-submit).
 ClickomaniaSolution.lean and its proof imports supply the matching proved
-declarations and do not import this Challenge. All thirty proof axiom reports
+declarations and do not import this Challenge. All thirty-one proof axiom reports
 are standard-only. See VERIFICATION.md and PAPER-FIDELITY.md.
 -/
 @[expose] public section
@@ -819,3 +819,40 @@ theorem binary_color_logspace (input : List Bool) :
       Nat.clog 2 ((binaryColorRun input).peak+1) ≤
       32*(Nat.clog 2 (input.length+2)+3) := by sorry
 end ClickomaniaBinaryRuns
+
+namespace ClickomaniaPDA.GrammarLR
+open List Symbol
+variable {T : Type}
+abbrev Form (g : ContextFreeGrammar T) := List (Symbol T g.NT)
+abbrev GrammarRule (g : ContextFreeGrammar T) := ContextFreeRule T g.NT
+
+/-- Rightmost derivations, using the standard distinguished initial production convention. -/
+inductive Path (g : ContextFreeGrammar T) : Form g → Prop where
+  | init : Path g [nonterminal g.initial]
+  | step (p : Form g) (r : GrammarRule g) (w : List T) (hr : r ∈ g.rules)
+      (prev : Path g (p ++ [nonterminal r.input] ++ w.map terminal)) :
+      Path g (p ++ r.output ++ w.map terminal)
+
+inductive Handle (g : ContextFreeGrammar T) : Form g → Form g → List T → Option (GrammarRule g) → Prop where
+  | start : Handle g [] [nonterminal g.initial] [] none
+  | rule (p : Form g) (r : GrammarRule g) (w : List T) (hr : r ∈ g.rules)
+      (prev : Path g (p ++ [nonterminal r.input] ++ w.map terminal)) : Handle g p r.output w (some r)
+
+def Completes (g : ContextFreeGrammar T) (s : Form g) : Prop :=
+  ∃ w : List T, g.Derives s (w.map terminal)
+
+/-- The Knuth rightmost-handle LR(k) condition: the right endpoint and the next k
+terminals determine both the handle production and its position. -/
+def LRk (g : ContextFreeGrammar T) (k : ℕ) : Prop :=
+  ∀ (p β : Form g) (w : List T) (r : Option (GrammarRule g))
+    (q δ : Form g) (x : List T) (s : Option (GrammarRule g)) (y : List T),
+    Handle g p β w r → Handle g q δ x s →
+    Completes g (p ++ β ++ w.map terminal) → Completes g (q ++ δ ++ x.map terminal) →
+    p ++ β ++ y.map terminal = q ++ δ ++ x.map terminal →
+    w.take k = y.take k → p=q ∧ r=s
+
+
+theorem no_lr_grammar {c : ℕ} (hc : 2≤c) (g : ContextFreeGrammar (Fin c)) [Fintype g.NT]
+    (k : ℕ) (hg : ∀ w : List (Fin c), w∈g.language ↔ SameGame.Win w) : ¬ LRk g k := by sorry
+
+end ClickomaniaPDA.GrammarLR

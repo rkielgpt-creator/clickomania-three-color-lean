@@ -27,11 +27,14 @@ project:
     and register bounds are compared. For every s>=2 no deterministic finite
     pushdown recognizer, including one with a right endmarker, or finite
     operational bounded-lookahead shift/reduce table recognizes the winners.
+    The literal rightmost-handle LR(k) condition also excludes all ordinary
+    finite grammars over these alphabets; an explicit bounded-prefetch parser
+    and finite viable-stack selection prove the deterministic PDA implication.
     The cited Biedl odd/even binary-color criterion and an actual literal
     binary-color logarithmic-bit-space decision procedure are proved, with
     polynomial charged time, not the cited optimized linear time. Conventional
-    Turing logspace equivalence and Knuth's LR grammar-to-table construction
-    are mathematical context, not additional Lean axioms.
+    Turing logspace equivalence is mathematical context, not an additional
+    Lean axiom.
   authors: ["Ryan Kielhorn"]
   responsible_maintainers: ["Ryan Kielhorn"]
   license: CC-BY-4.0
@@ -77,7 +80,7 @@ sources:
     type: paper
     relationship: background
     id: "https://doi.org/10.1016/S0019-9958(65)90426-2"
-    note: "Classical LR grammar-to-parser equivalence; the finite operational table compiler is independently formalized."
+    note: "Classical LR grammar-to-parser implication, proved here by an explicit bounded-prefetch parser and finite viability summaries."
 related_formalizations:
   - title: "Original Clickomania version-one Lean supplement"
     authors: ["Ryan Kielhorn"]
@@ -92,7 +95,7 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
-  scope: "Thirty exact targets: principal Theorems 1 and 2, direct interval algorithm, sharper chain and two-marker variant, finite parser impossibility, cited binary-color criterion and logarithmic-space decision, plus supporting grammar and encoding arguments."
+  scope: "Thirty-one exact targets: principal Theorems 1 and 2, direct interval algorithm, sharper chain and two-marker variant, finite parser and conventional rightmost-handle LR(k) grammar impossibility, cited binary-color criterion and logarithmic-space decision, plus supporting grammar and encoding arguments."
   main_results:
     - declaration: "ClickomaniaPalomar.three_colour_const"
       file: "ClickomaniaSolution.lean"
@@ -184,14 +187,17 @@ status:
     - declaration: "ClickomaniaBinaryRuns.binary_color_logspace"
       file: "ClickomaniaBinaryColorDecider.lean"
       comparator_config: "comparator.json"
+    - declaration: "ClickomaniaPDA.GrammarLR.no_lr_grammar"
+      file: "LRBridge.lean"
+      comparator_config: "comparator.json"
 fidelity:
-  divergences: "The original first-occurrence and fixed-table bank-and-stride label assignments need not yield identical literal boards, but both preserve winning. The explicit finite deterministic word-RAM model verifies charged streaming, replay and buffered composition and logarithmic word cost; standard Turing logspace simulation is explained in the resource document. The operational finite LR table compiler is formalized, while the classical grammar-to-table theorem is cited. The binary-color decider formalizes cited odd/even criteria and uses a polynomial-time pointer scan, not the earlier optimized linear time. The cubic gamma upper bound uses the direct interval table rather than the sharper prior matrix multiplication bound."
+  divergences: "The original first-occurrence and fixed-table bank-and-stride label assignments need not yield identical literal boards, but both preserve winning. The explicit finite deterministic word-RAM model verifies charged streaming, replay and buffered composition and logarithmic word cost; standard Turing logspace simulation is explained in the resource document. The operational finite LR table compiler and the conventional finite rightmost-handle LR(k) grammar to deterministic PDA implication are both formalized. The binary-color decider formalizes cited odd/even criteria and uses a polynomial-time pointer scan, not the earlier optimized linear time. The cubic gamma upper bound uses the direct interval table rather than the sharper prior matrix multiplication bound."
 automation:
   methods:
     - method: agent
       tool_setup: "The original manuscript credits Claude Fable 5.2 with the construction, proofs and original Lean formalization under Ryan Kielhorn's direction, with ChatGPT assisting revision and additional checks."
     - method: agent
-      tool_setup: "ChatGPT Dot migrated the exact published source to the Lean module system, added complete proofs of arbitrary CFG normalization, quantitative length, the pumping lemma, deterministic-pushdown nonrecognition, the binary-name target grammar, full word-RAM complexity and time exponent, sharp chain and alternating marker, interval algorithm, finite LR parser and binary-color odd/even criterion plus pointer decider, and prepared standalone Challenge and Solution files."
+      tool_setup: "ChatGPT Dot migrated the exact published source to the Lean module system, added complete proofs of arbitrary CFG normalization, quantitative length, the pumping lemma, deterministic-pushdown nonrecognition, the binary-name target grammar, full word-RAM complexity and time exponent, sharp chain and alternating marker, interval algorithm, finite LR parser and binary-color odd/even criterion plus pointer decider, and prepared standalone Challenge and Solution files. The revision adds a proved conventional LR(k) grammar implication to a deterministic endmarker pushdown automaton, using finite viable-stack summaries and exact successful parser continuations."
 review:
   status: agent-reviewed
-  notes: "The modern Lean build passed all thirty exact targets with standard foundational axioms. Independent standalone Challenge comparison passed the statement and axiom checks. All three stock kernels separately accepted the exact Solution export; the local combined invocation could not launch its isolated kernel subprocesses. Palomar independently verifies its pinned submission. No human referee endorsement is claimed."
+  notes: "The revised independent Challenge and actual Solution compiled successfully. All thirty-one exact Solution targets report only standard foundational axioms. Full revised Comparator export and external kernel verification are pending; the previous approved thirty-target commit passed the historical independent statement and axiom checks and three stock kernels. The final revised commit requires Palomar full preflight. No human referee endorsement is claimed."

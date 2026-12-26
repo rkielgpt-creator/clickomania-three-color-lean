@@ -31,7 +31,7 @@ ClickomaniaBinaryNames.lean,"New proof of published Clickomania paper and cited 
 ClickomaniaBinaryNamesResource.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,de8684d334ff9e28fa71e0c31be63d43549bd9a41653040c0edf8d2d3c0922fb
 ClickomaniaBinaryNormalization.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,b834fbf5cb901a4c68a793c11dc7456258730d710d1290b9082b0a2a1b65966d
 ClickomaniaBinaryRuns.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,0394b36d701504194046f6044b0d16ec13672ee2670ebfa4280a99c1e42c054e
-ClickomaniaChallenge.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,a063deab15a595ff75848d5364507df311d2860661c5feaba0dde74421bc56f8
+ClickomaniaChallenge.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,6548fbc309d40774f8ecad21a2f0032fe990508ac8a0870f5583122b6a19a02b
 ClickomaniaCompiler.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,4b51849d45193f89f70e7a1652a6058dfdcd50bbdc9b07d37ed275b1b88813ce
 ClickomaniaCompilerCost.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,fccf028cc668592b4336327597490822fe1bb563ca6906d1688da899e6dce596
 ClickomaniaComplexityModel.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,2f74953ca8416aeef42804489c5fe01a9ee824a3f716ff0c6762f39d1a7f4e8d
@@ -53,7 +53,7 @@ ClickomaniaQuantitative.lean,"New proof of published Clickomania paper and cited
 ClickomaniaRAM.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,5a00363225b9ea6f2b28b1d3ab67315eca166d95a2b78cae01d3cc81b70a5dc0
 ClickomaniaRawBinary.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,1ffa201379e497c33b5cd2da33575d094d41761bf53cd25ad8df5daea510279e
 ClickomaniaSharpChain.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,c4a46541e0eed68feabd2a7d1820aee0a4afaca10a4bb35c232cdf7080e9b127
-ClickomaniaSolution.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,304593ddfd6762650011f21c98508bc832ebc1c28ccbe775ef42319ef40b7947
+ClickomaniaSolution.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,a3e6a8f1d78372f8205d19299817ae17adf44a95f2dc7053951c07f8fe220200
 ClickomaniaStreaming.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,673d01b486d500c7cf9b9a38e4eabe7502c3f9389488144dcd4fc7d39d69bf4d
 ClickomaniaTableDP.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,084faa3b9ffd7fb650371001acfb047c72805fa002edf096b4f4e3c22761c1f2
 ClickomaniaTheorem2Complete.lean,"New proof of published Clickomania paper and cited binary-color consequence, or standalone statement specification",,f2b4c98333ecaea53bb3d717a829aad64632913c87caba8616671ebe8cfce2ec
@@ -92,3 +92,7 @@ SameGame/Sizes.lean,"Published Zenodo 25407247 supplement, modern Lean migration
 SameGame/Slices.lean,"Published Zenodo 25407247 supplement, modern Lean migration",98dc4a66153662daa4747ba8777857f7c30467b204210f88634a3ee07b809f49,e4207ad2b443568ec4123fac7e2e36b7a62f461cc4b475987d6272cfefe982ff
 SameGame/Substitution.lean,"Published Zenodo 25407247 supplement, modern Lean migration",9a806e435343f52b08148e1995f45032a6e2ac663b0ff6d025b6d2a5378406c2,eb4dc0663e8dafce7352668fec528af6f2f0850aa1a6c5b6567ea439dc421dd4
 SameGame/Ternary.lean,"Published Zenodo 25407247 supplement, modern Lean migration",601235c2bcedc1c37f8d702b55033dfc742d086a36593af2e645a59b3609839a,ad8c57a7e810bef9af20faaa84cbc3db80ad7964ba30a76405b556a585ceca23
+LRBridge.lean,Additional independently checked conventional LR(k) grammar bridge,,0edf6cc178c4355a1743d156bde0d1a8de544bdf36a91e0b2ef063f0a6f865ae
+LRGrammar.lean,Additional independently checked conventional LR(k) grammar bridge,,1e9a57cc25335003e4f69d1c313bbbcc33787c61e7dff2fd1d2613dc12bc7326
+LRParserMachine.lean,Additional independently checked conventional LR(k) grammar bridge,,4aa834f3ed427107029e4e012e209ccb82a90a5420c320b81b65866522c774c9
+LRViability.lean,Additional independently checked conventional LR(k) grammar bridge,,b0068536b6dfc09cb50b4cda3bf333968e9574ddb29a95d77a6e5106df7023a1

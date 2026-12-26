@@ -1,0 +1,6 @@
+Lean files: 97
+All module headers present; no Lean symlinks.
+Maximum physical lines: 894 (ClickomaniaTheorem2Complete.lean)
+Challenge: 858 physical lines, 39431 bytes.
+Exact workflow pin e6254aed82dfc3bace3b4a7109c2c29a1cca56e8, full mode, palomar-standard-v1.
+Source-only stage, no private collaboration materials, no credentials or generated object files.

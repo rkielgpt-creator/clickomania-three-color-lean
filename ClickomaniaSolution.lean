@@ -9,6 +9,7 @@ public import ClickomaniaSharpChain
 public import ClickomaniaTwoMarkers
 public import ClickomaniaEndmarkerNonDeterministic
 public import ClickomaniaLR
+public import LRBridge
 public import ClickomaniaTheorem2Complete
 public import ClickomaniaBinaryColorDecider
 
@@ -152,3 +153,5 @@ end ClickomaniaPalomar
 #print axioms ClickomaniaBinaryRuns.even_criterion
 #print axioms ClickomaniaBinaryRuns.binaryColor_live_word_bits
 #print axioms ClickomaniaBinaryRuns.binary_color_logspace
+
+#print axioms ClickomaniaPDA.GrammarLR.no_lr_grammar

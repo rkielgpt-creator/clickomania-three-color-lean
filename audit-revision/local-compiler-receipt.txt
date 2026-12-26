@@ -1,0 +1,8 @@
+Exact revised source check, Lean 4.36.0-rc2 (b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a).
+Base commit cf7c65304a5a1f5ddd4e5eb5fe44f953abc24c91; all 93 original Lean files verified byte-for-byte against cached base before changes.
+New bridge modules each compiled successfully; independently compiled revised Challenge against canonical Mathlib only: exit 0.
+Compiled revised Solution with exact original dependency cache and four new bridge modules: exit 0.
+Exact target name audit: 31 expected, 31 reported, no missing/extra names, no nonstandard axioms.
+Challenge SHA256 6548fbc309d40774f8ecad21a2f0032fe990508ac8a0870f5583122b6a19a02b
+Solution SHA256 a3e6a8f1d78372f8205d19299817ae17adf44a95f2dc7053951c07f8fe220200
+Full revised export comparison and independent second-kernel verification must still be completed. The previous 30-target stock-kernel receipts are historical only. The official pinned full GitHub workflow is configured and required before submission.

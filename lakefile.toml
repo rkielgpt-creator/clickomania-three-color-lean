@@ -1,5 +1,5 @@
 name = "ClickomaniaReview"
-version = "1.0.0"
+version = "1.1.0"
 defaultTargets = ["ClickomaniaSolution"]
 
 [[require]]
@@ -126,3 +126,15 @@ name = "ClickomaniaBinaryColorCriterion"
 
 [[lean_lib]]
 name = "ClickomaniaBinaryColorDecider"
+
+[[lean_lib]]
+name = "LRGrammar"
+
+[[lean_lib]]
+name = "LRViability"
+
+[[lean_lib]]
+name = "LRParserMachine"
+
+[[lean_lib]]
+name = "LRBridge"
